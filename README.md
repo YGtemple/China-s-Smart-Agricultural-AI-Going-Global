@@ -1,29 +1,11 @@
-<div align="right">
+# 中国农业 AI 出海研究
 
-**[English](README.md)** · [简体中文](README.zh-CN.md)
+我想研究中国农业 AI 产品走向海外时，技术优势怎样转化为当地用户愿意购买和持续使用的产品。这个仓库先保留研究方向，后续再逐步补充有来源的材料。
 
-</div>
+## 使用方法
 
-# China's Smart Agricultural AI Going Global
+我会围绕目标市场、农业场景、产品交付、数据要求和商业落地整理资料。阅读时可把这些问题作为选题框架。
 
-Research notes on taking Chinese agricultural AI products to overseas markets.
+## 当前状态
 
-<sub>Markdown · research notes</sub>
-
----
-
-## What it covers
-
-Where Chinese agricultural AI has an export advantage, and where it does not. The notes look at:
-
-- Which product categories travel well across markets and which are bound to local conditions
-- Regulatory and data constraints that differ by destination
-- The gap between technical capability and what a foreign buyer will actually purchase
-
-## Note
-
-Notes rather than conclusions — the document set is still growing, and each section states its sources so a claim can be re-checked later.
-
-## License
-
-MIT
+仓库目前只有项目说明，尚未提交完整研究报告、案例库或产品代码。现有文字表达研究范围与计划，不代表已经完成调研。
